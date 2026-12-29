@@ -1,0 +1,12 @@
+{
+  "name": "napo-api",
+  "version": "0.2.7",
+  "license": "MIT",
+  "author": {
+    "name": "Napo API",
+    "email": "contact@napoapi.com"
+  },
+  "homepage": "https://napoapi.com/?utm_source=claude&utm_medium=directory-link&utm_campaign=plugin",
+  "description": "Research Amazon products, compare seller offers and benchmark competitors with Napo API.",
+  "privacyPolicyUrl": "https://napoapi.com/privacy"
+}

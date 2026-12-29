@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "napo": {
+      "type": "http",
+      "url": "https://api.napoapi.com/mcp"
+    }
+  }
+}
